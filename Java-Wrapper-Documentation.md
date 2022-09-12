@@ -24,7 +24,7 @@ writer.write(stream);
 
 ## Making a new world from scratch
 
-```
+```java
 World world = new World();
 Map<Position, Shape> shapes = new HashMap<>();
 
