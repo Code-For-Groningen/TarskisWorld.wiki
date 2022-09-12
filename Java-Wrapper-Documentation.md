@@ -38,3 +38,9 @@ world.setFileType("WldF");
 world.setTimestampsList("C0");
 ```
 
+## Validating a file created by another wrapper
+```java
+InputStream stream = ...;
+WorldValidator validator = new WorldValidator(stream);
+validator.validate();
+```
